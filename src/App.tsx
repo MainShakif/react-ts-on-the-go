@@ -3,7 +3,7 @@ import type { CountryType } from "./type";
 import Countries from "./Countries/Countries";
 
 const App = () => {
-  // step-1: Create a promise to load data
+  //* step-1: Create a promise to load data
   const countriesPromise = async (): Promise<CountryType[]> => {
     const res = await fetch("https://openapi.programming-hero.com/api/all");
     const data = await res.json();

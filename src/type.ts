@@ -12,4 +12,10 @@ export interface CountryType {
       alt: string;
     };
   };
+  population: {
+    population: string;
+  };
+  capital: {
+    capital: string;
+  };
 }
