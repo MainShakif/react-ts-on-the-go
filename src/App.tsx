@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { CountryType } from "./type";
-import Countries from "./components/Countries";
+import Countries from "./Countries/Countries";
 
 const App = () => {
   // step-1: Create a promise to load data
