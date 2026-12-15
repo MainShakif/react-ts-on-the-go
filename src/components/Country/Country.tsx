@@ -4,14 +4,15 @@ import "./country.css";
 
 export interface CountryProps {
   country: CountryType;
+  handleVisitedCountry : (country:CountryType)=>void
 }
 
-export default function Country({ country }: CountryProps) {
+export default function Country({ country,handleVisitedCountry }: CountryProps) {
   const [visited,setVisited] = useState<boolean>(false);
 
   const handleVisited = () =>{
     // setVisited(true);
-    // // *toogle
+   // **toogle
     // if(visited===true){
     //   setVisited(false);
     // }
@@ -21,6 +22,7 @@ export default function Country({ country }: CountryProps) {
     // }
 
     setVisited(!visited);
+    handleVisitedCountry(country);
 } 
 
   
